@@ -5,9 +5,9 @@ INGAT LE PENTING INI :
 
 
 CARA RUN:
-1. Run cell yang ada di(enakan pake colab sih atau kalo menghendaki di jupyter ya silahkan sih hehe (awal dibuat pake notebooks sisanya pake colab waktu masuk masukin rumus dan percobaan terakhir)): 
+1. Run cell yang ada di(enakan pake colab sih atau kalo menghendaki di jupyter ya silahkan sih hehe (awal dibuat pake jupyter, sisanya pake colab waktu masuk masukin rumus dan percobaan terakhir)): 
     Proyek-Sentimen-Reyhan\notebooks\Sentiment_Analysis_Training.ipynb
-    RUN satu persatu dan pastikan tidak ada yang eror
+    RUN dan pastikan tidak ada yang eror
 
 2. jika sudah run main.py terserah dimana saja
 
