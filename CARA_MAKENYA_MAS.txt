@@ -1,0 +1,26 @@
+INGAT LE PENTING INI :
+    1. semua yang diperlukan udah ada di requirements 
+    2. usahakan pake UV biar ga nabrak sana sin (kecuali kalo emang versinya sama atau lebih baru dari requirements sih gpp silahkan)
+    
+
+
+CARA RUN:
+1. Run cell yang ada di(enakan pake colab sih atau kalo menghendaki di jupyter ya silahkan sih hehe (awal dibuat pake notebooks sisanya pake colab waktu masuk masukin rumus dan percobaan terakhir)): 
+    Proyek-Sentimen-Reyhan\notebooks\Sentiment_Analysis_Training.ipynb
+    RUN satu persatu dan pastikan tidak ada yang eror
+
+2. jika sudah run main.py terserah dimana saja
+
+
+INCASE MAU TRAINING MODEL MAS:
+1. tambahkan data dulu di \data\raw\data_gabungan.csv, contoh mau nambahin 1000 data maka ambil 20% atau sekitarnya tambahkan ke data\raw\benchmark.csv
+2. jika sudah training datanya dengan:
+    python retrain.py train --data data\raw\data_gabungan.csv --benchmark data\raw\benchmark.csv lalu tunggu beberapa saat 
+3. python retrain.py list (kalo lupa ID_ASLI_ANDA)
+4. python retrain.py promote --candidate exp-ID_ASLI_ANDA (kalau keterangannya candidate is better ya, ini diliat dari macroF1)
+5. python main.py run kan lagi saja 
+
+
+good luck 
+
+
