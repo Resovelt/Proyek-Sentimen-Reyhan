@@ -14,11 +14,12 @@ CARA RUN:
 
 INCASE MAU TRAINING MODEL MAS:
 1. tambahkan data dulu di \data\raw\data_gabungan.csv, contoh mau nambahin 1000 data maka ambil 20% atau sekitarnya tambahkan ke data\raw\benchmark.csv
-2. jika sudah training datanya dengan:
+2. kalau sampe eror disebabkan format atau ketentuanya yang salah bisa jalankan test.py agar tau baris berapa yang tidak cocok
+3. jika sudah training datanya dengan:
     python retrain.py train --data data\raw\data_gabungan.csv --benchmark data\raw\benchmark.csv lalu tunggu beberapa saat 
-3. python retrain.py list (kalo lupa ID_ASLI_ANDA)
-4. python retrain.py promote --candidate exp-ID_ASLI_ANDA (kalau keterangannya candidate is better ya, ini diliat dari macroF1)
-5. python main.py run kan lagi saja 
+4. python retrain.py list (kalo lupa ID_ASLI_ANDA)
+5. python retrain.py promote --candidate exp-ID_ASLI_ANDA (kalau keterangannya candidate is better ya, ini diliat dari macroF1)
+6. python main.py run kan lagi saja 
 
 
 good luck 
