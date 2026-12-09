@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+
+# Artifact hasil training dibuat ulang oleh notebook; jangan commit model dari sumber tak tepercaya
+artifacts/models/**/*.pkl
+artifacts/vectorizers/**/*.pkl
+artifacts/candidates/
+artifacts/archive/
+reports/artifacts_export.zip
+data/processed/*.csv

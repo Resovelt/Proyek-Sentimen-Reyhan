@@ -1,0 +1,7 @@
+konfigurasi,fitur,val_accuracy,val_f1_macro,detik_preprocess
+baseline (default),7578,0.8438,0.8147,1.2479
+tanpa normalisasi slang,7602,0.8438,0.8137,0.3229
+tanpa pemadatan huruf berulang,7577,0.8433,0.8139,0.8534
++ stopword removal,7533,0.8412,0.8066,1.2863
++ hapus angka,7453,0.8438,0.8145,1.2721
++ pertahankan emoji,7578,0.8438,0.8147,1.2384

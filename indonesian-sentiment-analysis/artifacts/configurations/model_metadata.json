@@ -1,0 +1,153 @@
+{
+  "model_name": "indonesian-sentiment-multinomial-nb",
+  "algorithm": "sklearn.naive_bayes.MultinomialNB",
+  "dataset_identifier": "data_gabungan.csv",
+  "dataset_source": "unspecified",
+  "dataset_license": "UNVERIFIED - check the dataset source",
+  "dataset_sha256": "0526b011e8c34cee180a7b9021c6a995f98dddfac1669ea36dac80e94c39a101",
+  "is_synthetic_demo": false,
+  "training_date_utc": "2026-12-09T12:30:47+00:00",
+  "feature_extraction": {
+    "kind": "tfidf",
+    "class": "TfidfVectorizer",
+    "n_features": 35027,
+    "token_pattern": "(?u)\\b\\w+\\b|[🀀-🫿☀-➿⬀-⯿]"
+  },
+  "preprocessing_config": {
+    "unicode_form": "NFKC",
+    "case_folding": true,
+    "url_handling": "remove",
+    "mention_handling": "remove",
+    "hashtag_handling": "keep_text",
+    "normalize_slang": true,
+    "collapse_repeats": true,
+    "protect_proper_nouns": true,
+    "keep_emoji": false,
+    "remove_numbers": false,
+    "remove_special_chars": true,
+    "remove_stopwords": false,
+    "stemming": false,
+    "min_token_length": 1
+  },
+  "class_labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "hyperparameters": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "alpha": 0.05,
+    "fit_prior": false,
+    "min_df": 2,
+    "max_df": 1.0,
+    "class_prior": null
+  },
+  "random_seed": 42,
+  "split_sizes": {
+    "train": 9431,
+    "validation": 2021,
+    "test": 2022
+  },
+  "class_distribution_after_cleaning": {
+    "positive": 7597,
+    "negative": 4280,
+    "neutral": 1597
+  },
+  "metrics": {
+    "selection_split": "validation",
+    "validation": {
+      "accuracy": 0.875804057397328,
+      "precision_macro": 0.852049161377431,
+      "recall_macro": 0.8525087566084752,
+      "f1_macro": 0.8522388962929036,
+      "precision_weighted": 0.8756084067284421,
+      "recall_weighted": 0.875804057397328,
+      "f1_weighted": 0.8756708416901798,
+      "confusion_matrix": [
+        [
+          1042,
+          26,
+          72
+        ],
+        [
+          21,
+          194,
+          24
+        ],
+        [
+          86,
+          22,
+          534
+        ]
+      ],
+      "labels": [
+        "positive",
+        "neutral",
+        "negative"
+      ],
+      "n_samples": 2021
+    },
+    "test": {
+      "accuracy": 0.8674579624134521,
+      "precision_macro": 0.8428478767238129,
+      "recall_macro": 0.8460225720063398,
+      "f1_macro": 0.8444193805093976,
+      "precision_weighted": 0.8677915285118274,
+      "recall_weighted": 0.8674579624134521,
+      "f1_weighted": 0.8676137005243086,
+      "confusion_matrix": [
+        [
+          1029,
+          25,
+          86
+        ],
+        [
+          17,
+          194,
+          29
+        ],
+        [
+          87,
+          24,
+          531
+        ]
+      ],
+      "labels": [
+        "positive",
+        "neutral",
+        "negative"
+      ],
+      "n_samples": 2022
+    }
+  },
+  "library_versions": {
+    "python": "3.14.7",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "experiment_id": "exp-20261209T123047Z-56b32267",
+  "artifact_files": {
+    "model": {
+      "path": "models/naive_bayes/model.pkl",
+      "sha256": "37bf5e6c5e36993333932cdb6b4d987e195259814b143b3fb309c26e413d1443"
+    },
+    "vectorizer": {
+      "path": "vectorizers/naive_bayes/tfidf_vectorizer.pkl",
+      "sha256": "baeaf5cd046e84e2e56f4627a2c85de2bbeeede5b1323c9b39571ba2951607ac"
+    },
+    "preprocessing": {
+      "path": "configurations/preprocessing.json",
+      "sha256": "a43a204b4484977bf7ec3e1f644f9da28e8c1c8993b0e39cd7ea2fd6b62cace6"
+    },
+    "dictionary": {
+      "path": "dictionaries/slang_dictionary.csv",
+      "sha256": "930d631f777b3fb4294179f01f98cf8b4112df4a14716b7cd07e7b8771ea4241"
+    }
+  }
+}

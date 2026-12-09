@@ -1,0 +1,16 @@
+{
+  "unicode_form": "NFKC",
+  "case_folding": true,
+  "url_handling": "remove",
+  "mention_handling": "remove",
+  "hashtag_handling": "keep_text",
+  "normalize_slang": true,
+  "collapse_repeats": true,
+  "protect_proper_nouns": true,
+  "keep_emoji": false,
+  "remove_numbers": false,
+  "remove_special_chars": true,
+  "remove_stopwords": false,
+  "stemming": false,
+  "min_token_length": 1
+}

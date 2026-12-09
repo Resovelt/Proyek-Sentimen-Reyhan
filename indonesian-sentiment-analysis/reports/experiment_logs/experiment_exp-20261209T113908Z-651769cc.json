@@ -1,0 +1,109 @@
+{
+  "experiment_id": "exp-20261209T113908Z-651769cc",
+  "finished_utc": "2026-12-09T11:39:08+00:00",
+  "dataset": {
+    "dataset_id": "IndoNLU SmSA (train+valid+test digabung)",
+    "dataset_source": "https://github.com/IndoNLP/indonlu (dataset/smsa_doc-sentiment-prosa); https://huggingface.co/datasets/indonlp/indonlu",
+    "dataset_license": "MIT (menurut kartu dataset IndoNLU di Hugging Face)",
+    "sha256": "853526b6f80ebfc8829cef12292790a47a4af2e01bd9f90682dee45a6356d80a",
+    "rows_raw": 12760,
+    "rows_after_cleaning": 12679,
+    "rows_used_for_training": 12673,
+    "is_synthetic_demo": false
+  },
+  "validation_issues": {
+    "missing_text": 0,
+    "empty_text": 0,
+    "missing_label": 0,
+    "invalid_label": 0,
+    "wrong_data_type": 0,
+    "too_short": 0,
+    "duplicate": 81,
+    "conflicting_label": 0
+  },
+  "class_distribution_raw": {
+    "positive": 7359,
+    "neutral": 1367,
+    "negative": 4034
+  },
+  "split_sizes": {
+    "train": 8871,
+    "validation": 1901,
+    "test": 1901
+  },
+  "seed": 42,
+  "preprocessing": {
+    "unicode_form": "NFKC",
+    "case_folding": true,
+    "url_handling": "remove",
+    "mention_handling": "remove",
+    "hashtag_handling": "keep_text",
+    "normalize_slang": true,
+    "collapse_repeats": true,
+    "protect_proper_nouns": true,
+    "keep_emoji": false,
+    "remove_numbers": false,
+    "remove_special_chars": true,
+    "remove_stopwords": false,
+    "stemming": false,
+    "min_token_length": 1
+  },
+  "selected_model": {
+    "feature": "CountVectorizer",
+    "hyperparameters": {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "alpha": 0.3,
+      "fit_prior": false,
+      "min_df": 2,
+      "max_df": 1.0,
+      "class_prior": null
+    }
+  },
+  "validation_metrics_selected": {
+    "accuracy": 0.8385060494476592,
+    "f1_macro": 0.809977119103981
+  },
+  "test_metrics_selected": {
+    "accuracy": 0.8485007890583903,
+    "precision_macro": 0.8086942975631727,
+    "recall_macro": 0.8330476717932572,
+    "f1_macro": 0.8197433176824047,
+    "precision_weighted": 0.8536718677205143,
+    "recall_weighted": 0.8485007890583903,
+    "f1_weighted": 0.8501265598885166,
+    "confusion_matrix": [
+      [
+        948,
+        38,
+        111
+      ],
+      [
+        9,
+        162,
+        32
+      ],
+      [
+        76,
+        22,
+        503
+      ]
+    ],
+    "labels": [
+      "positive",
+      "neutral",
+      "negative"
+    ],
+    "n_samples": 1901
+  },
+  "libraries": {
+    "python": "3.14.7",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  }
+}
